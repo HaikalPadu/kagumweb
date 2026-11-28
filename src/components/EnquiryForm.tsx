@@ -12,7 +12,7 @@ export default function EnquiryForm({ kind }: { kind: "career" | "programme" }) 
   const { submit, pending, status, sent } = useApplication(career ? "Career application" : "Programme registration");
   return <form onSubmit={submit} className="form-panel mx-auto max-w-3xl rounded-xl border border-slate-200 bg-slate-50 p-6 sm:p-10">
     <FormGraphic kind={kind} />
-    <h2 className="heading text-3xl">{career ? "Apply for a position" : "Register your interest"}</h2>
+    <h2 className="heading text-3xl">{career ? "Career Application Form" : "Register your interest"}</h2>
     <p className="mt-4 leading-relaxed text-slate-600">{career ? "Applications open in December 2026. Prepare your application below." : "Select a programme and share your preferred dates. Our team will confirm availability."} Submit this form to send your application directly to info@kagum.co.</p>
     <div className="mt-8 grid gap-5 sm:grid-cols-2"><label>Full name *<input name="name" required autoComplete="name" /></label><label>Email *<input name="email" type="email" required autoComplete="email" /></label><label>Phone *<input name="phone" type="tel" required autoComplete="tel" /></label><label>{career ? "Position" : "Programme"} *<select name="selection" required defaultValue=""><option value="" disabled>Select an option</option>{options.map(option => <option key={option}>{option}</option>)}</select></label></div>
     {career && <label className="mt-5">Employment type *<select name="employmentType" required defaultValue=""><option value="" disabled>Select employment type</option><option>Internship</option><option>Part time</option><option>Full time</option></select></label>}

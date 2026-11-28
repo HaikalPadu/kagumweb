@@ -38,7 +38,7 @@ export default function Contact() {
           </div>
           <form onSubmit={submit} className="form-panel rounded-lg bg-slate-50 p-8 md:p-12">
             <FormGraphic />
-            <h2 className="heading text-3xl">Send us a message</h2>
+            <h2 className="heading text-3xl">Send Us a Message</h2>
             <p className="mt-2 text-slate-600">Send your enquiry directly to info@kagum.co.</p>
             <div className="mt-8 grid gap-5 md:grid-cols-2">
               <label>Full name *<input name="name" defaultValue={draft?.name} required placeholder="Your name" /></label>

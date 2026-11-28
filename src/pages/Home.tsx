@@ -23,7 +23,7 @@ export default function Home() {
           <div className="fade-up max-w-3xl">
             <Eyebrow light>Kagum Advance Group Sdn. Bhd.</Eyebrow>
             <h1 className="heading mt-6 text-5xl leading-[1.02] md:text-7xl lg:text-[5.5rem]">
-              Build capability.<br /><span className="text-brand-light">Create impact.</span>
+              Welcome to <span className="text-brand-light">Kagum Advance.</span>
             </h1>
             <p className="mt-7 max-w-xl text-lg leading-relaxed text-white/85 md:text-xl">
               Kagum Academy, Kagum Digital and Kagum Supplies — one trusted partner for people and organisations ready to grow.
