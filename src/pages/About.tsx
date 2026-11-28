@@ -5,7 +5,7 @@ import { images } from "@/src/data/content";
 import { aboutCopy, welcome } from "@/src/data/wix-copy";
 
 const training = [["50+", "COURSE OFFERED"], ["40+", "COMPLETED PROJECTS"], ["10+", "TOP COLLABORATIONS"], ["2500+", "TRAINED PARTICIPANTS"]];
-const digital = [["12,000,000+", "VIDEO VIEWS"], ["750,000+", "AUDIENCE REACH"], ["8,000+", "PROFILE VIEWS"], ["17,000+", "ENGAGED AUDIENCE"]];
+const digital = [["116,273+", "VIDEO VIEWS"], ["97,900+", "AUDIENCE REACH"], ["3,193+", "PROFILE VIEWS"], ["3,448+", "ENGAGED AUDIENCE"]];
 
 export default function About() {
   return <main>
