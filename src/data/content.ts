@@ -149,7 +149,7 @@ export const roles = [
 ];
 
 export const contact = {
-  email: "info@kagum.co",
+  email: "kagum.app@gmail.com",
   phone: "011-3969 9786",
   phoneHref: "https://wa.me/601139699786",
   hq: ["59 & 59A, Jalan Pulai Mutiara 4/10,", "Taman Pulai Mutiara,", "81300 Johor Bahru, Johor."],

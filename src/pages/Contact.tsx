@@ -40,7 +40,7 @@ export default function Contact() {
           <form onSubmit={submit} className="form-panel rounded-lg bg-slate-50 p-8 md:p-12">
             <FormGraphic />
             <h2 className="heading text-3xl">Send Us a Message</h2>
-            <p className="mt-2 text-slate-600">Send your enquiry directly to info@kagum.co.</p>
+            <p className="mt-2 text-slate-600">Send your enquiry directly to kagum.app@gmail.com.</p>
             <div className="mt-8 grid gap-5 md:grid-cols-2">
               <label>Full name *<input name="name" defaultValue={draft?.name} required placeholder="Your name" /></label>
               <label>Company<input name="company" placeholder="Optional" /></label>
@@ -50,7 +50,7 @@ export default function Contact() {
             <label className="mt-5">I'm interested in<select name="topic" defaultValue={draft?.topic}>{services.map((s) => <option key={s.id}>{s.title}</option>)}<option>Programme registration</option><option>Other</option></select></label>
             <label className="mt-5">Message *<textarea name="message" defaultValue={draft?.message} required rows={5} placeholder="Tell us a little about what you need..." /></label>
             {sent ? (
-              <div className="mt-6 flex gap-3 rounded-md bg-green-50 p-4 font-semibold text-green-800"><CheckCircle2 className="shrink-0" />Your enquiry has been sent to info@kagum.co.</div>
+              <div className="mt-6 flex gap-3 rounded-md bg-green-50 p-4 font-semibold text-green-800"><CheckCircle2 className="shrink-0" />Your enquiry has been sent to kagum.app@gmail.com.</div>
             ) : (
               <button disabled={pending} type="submit" className="mt-6 inline-flex items-center gap-2 rounded-md bg-brand px-7 py-4 text-sm font-bold uppercase tracking-wider text-white transition hover:bg-brand-dark">{pending ? "Sending…" : "Send enquiry"} <Send size={16} /></button>
             )}

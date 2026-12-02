@@ -33,13 +33,13 @@ export default async function applications(req: IncomingMessage & { body?: unkno
   if (typeof email !== "string" || !/^[^\s@\r\n]+@[^\s@\r\n]+\.[^\s@\r\n]+$/.test(email) || email.length > 254 || typeof data.fields.name !== "string" || !data.fields.name.trim()) return reply(400, { error: "Please provide your name and a valid email address." });
   if (data.fields.website) return reply(400, { error: "Invalid application" });
   const { SMTP_HOST, SMTP_PORT = "587", SMTP_USER, SMTP_PASS, SMTP_FROM } = process.env;
-  if (!SMTP_HOST || !SMTP_USER || !SMTP_PASS || !SMTP_FROM) return reply(503, { error: "Email delivery is not available yet. Please email info@kagum.co directly." });
+  if (!SMTP_HOST || !SMTP_USER || !SMTP_PASS || !SMTP_FROM) return reply(503, { error: "Email delivery is not available yet. Please email kagum.app@gmail.com directly." });
   const port = Number(SMTP_PORT);
   const transport = nodemailer.createTransport({ host: SMTP_HOST, port, secure: port === 465, requireTLS: port !== 465, auth: { user: SMTP_USER, pass: SMTP_PASS }, connectionTimeout: 10000, socketTimeout: 20000, disableFileAccess: true, disableUrlAccess: true });
   try {
-    const result = await transport.sendMail({ from: SMTP_FROM, to: "info@kagum.co", replyTo: email, subject: `Kagum website: ${data.topic.replace(/[\r\n]/g, " ")}`, text: fields.filter(([key]) => key !== "website").map(([key, value]) => `${key}: ${value}`).join("\n\n") });
+    const result = await transport.sendMail({ from: SMTP_FROM, to: "kagum.app@gmail.com", replyTo: email, subject: `Kagum website: ${data.topic.replace(/[\r\n]/g, " ")}`, text: fields.filter(([key]) => key !== "website").map(([key, value]) => `${key}: ${value}`).join("\n\n") });
     if (!result.accepted.length) throw new Error("Message rejected");
     return reply(200, { ok: true });
-  } catch { return reply(502, { error: "Email could not be sent. Please try again or email info@kagum.co." }); }
+  } catch { return reply(502, { error: "Email could not be sent. Please try again or email kagum.app@gmail.com." }); }
   finally { transport.close(); }
 }
