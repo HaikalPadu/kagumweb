@@ -20,15 +20,15 @@ export default function Home() {
         <img src={images.hero} alt="Kagum training session" className="absolute inset-0 h-full w-full object-cover" />
         <div className="absolute inset-0 bg-gradient-to-r from-ink/95 via-ink/75 to-ink/10" />
         <Container className="relative flex min-h-[680px] flex-col justify-center py-24">
-          <div className="fade-up max-w-md">
+          <div className="fade-up max-w-2xl">
             <Eyebrow light>Kagum Advance Group Sdn. Bhd.</Eyebrow>
-            <h1 className="heading mt-6 text-4xl leading-[1.15] md:text-5xl">
+            <h1 className="heading mt-6 max-w-xl text-5xl leading-[1.1] md:text-6xl">
               Welcome to <span className="text-brand-light">Kagum Advance Group</span>
             </h1>
             <p className="mt-7 max-w-xl text-lg leading-relaxed text-white/85 md:text-xl">
               Kagum Academy, Kagum Digital and Kagum Supplies — one trusted partner for people and organisations ready to grow.
             </p>
-            <div className="mt-10 flex flex-wrap gap-4">
+            <div className="mt-10 flex items-stretch gap-3 [&>a]:justify-center [&>a]:px-3 [&>a]:text-[10px] sm:gap-4 sm:[&>a]:px-6 sm:[&>a]:text-sm [&>a>svg]:shrink-0">
               <ButtonLink to="/services">Our services</ButtonLink>
               <ButtonLink to="/services/training-provider" variant="outline">Explore Kagum Academy</ButtonLink>
             </div>
