@@ -14,8 +14,8 @@ export function Services() {
         <Container className="grid gap-20">
           {services.map((s, i) => {
             return (
-              <article key={s.id} className="grid items-center gap-12 lg:grid-cols-2">
-                <img src={s.image} alt={s.title} loading="lazy" className={`h-[420px] w-full rounded-lg object-cover ${i % 2 ? "lg:order-2" : ""}`} />
+              <article key={s.id} className="grid items-stretch gap-12 lg:grid-cols-2">
+                <img src={s.image} alt={s.title} loading="lazy" className={`h-[320px] w-full rounded-lg object-cover lg:h-full lg:min-h-[420px] ${i % 2 ? "lg:order-2" : ""}`} />
                 <div>
                   <div className="flex items-center gap-4">
                     <span className="heading text-5xl text-brand">0{i + 1}</span>
@@ -48,7 +48,7 @@ export function ServiceDetail({ id }: { id: string }) {
   const others = services.filter((x) => x.id !== id);
   return (
     <main>
-      <PageBanner eyebrow={s.eyebrow} title={s.title} text={s.short} image={s.image} />
+      <PageBanner eyebrow={s.eyebrow} title={s.title} text={s.short} image={s.image} logo="/assets/kagum-supplies-updated.png" />
       <section className="py-24">
         <Container className="grid gap-12 lg:grid-cols-[1fr_360px]">
           <div>

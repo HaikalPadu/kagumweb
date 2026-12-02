@@ -20,10 +20,10 @@ export default function Home() {
         <img src={images.hero} alt="Kagum training session" className="absolute inset-0 h-full w-full object-cover" />
         <div className="absolute inset-0 bg-gradient-to-r from-ink/95 via-ink/75 to-ink/10" />
         <Container className="relative flex min-h-[680px] flex-col justify-center py-24">
-          <div className="fade-up max-w-3xl">
+          <div className="fade-up max-w-md">
             <Eyebrow light>Kagum Advance Group Sdn. Bhd.</Eyebrow>
-            <h1 className="heading mt-6 text-5xl leading-[1.02] md:text-7xl lg:text-[5.5rem]">
-              Welcome to <span className="text-brand-light">Kagum Advance.</span>
+            <h1 className="heading mt-6 text-4xl leading-[1.15] md:text-5xl">
+              Welcome to <span className="text-brand-light">Kagum Advance Group</span>
             </h1>
             <p className="mt-7 max-w-xl text-lg leading-relaxed text-white/85 md:text-xl">
               Kagum Academy, Kagum Digital and Kagum Supplies — one trusted partner for people and organisations ready to grow.
@@ -90,11 +90,12 @@ export default function Home() {
       {/* Why Kagum */}
       <section className="bg-slate-50 py-24">
         <Container className="grid items-center gap-16 lg:grid-cols-2">
-          <div className="relative">
+          <div className="overflow-hidden rounded-lg bg-white">
             <img src={images.team} alt="Kagum team collaboration" loading="lazy" className="aspect-video h-auto w-full rounded-lg object-cover" />
-            <div className="absolute -bottom-8 -right-4 rounded-lg bg-brand p-8 text-white shadow-2xl md:-right-8">
-              <div className="heading text-5xl">HRDC</div>
-              <div className="mt-1 text-sm font-bold uppercase tracking-widest text-white/85">Claimable programmes</div>
+            <div className="flex flex-wrap items-center gap-5 border border-slate-200 p-6">
+              <img src="/assets/collaborations/hrdc-training.png" alt="HRD Corp registered training provider" className="h-16 w-16 object-contain" />
+              <img src="/assets/collaborations/hrdc-corp-claimable.png" alt="HRD Corp claimable" className="h-16 w-16 object-contain" />
+              <div className="text-sm font-bold uppercase tracking-widest text-ink">HRDC Claimable programmes</div>
             </div>
           </div>
           <div>

@@ -35,13 +35,14 @@ export function SectionTitle({ eyebrow, title, text, center = false }: { eyebrow
   );
 }
 
-export function PageBanner({ eyebrow, title, text, image, video }: { eyebrow: string; title: ReactNode; text: string; image: string; video?: string }) {
+export function PageBanner({ eyebrow, title, text, image, video, logo }: { eyebrow: string; title: ReactNode; text: string; image: string; video?: string; logo?: string }) {
   return (
     <section className="relative overflow-hidden bg-ink text-white">
       {video ? <video src={video} poster={image} autoPlay muted loop playsInline preload="metadata" tabIndex={-1} aria-hidden="true" className="pointer-events-none absolute inset-0 h-full w-full object-cover" /> : <img src={image} alt="" className="absolute inset-0 h-full w-full object-cover opacity-35" />}
       <div className="absolute inset-0 bg-gradient-to-r from-ink via-ink/85 to-transparent" />
       <Container className="relative py-24 md:py-32">
         <Eyebrow light>{eyebrow}</Eyebrow>
+        {logo && <div className="mt-6 w-60 rounded-lg bg-white px-5 py-3"><img src={logo} alt={typeof title === "string" ? title : "Service logo"} className="h-20 w-full object-cover" /></div>}
         <h1 className="heading mt-5 max-w-3xl text-5xl md:text-7xl">{title}</h1>
         <p className="mt-6 max-w-xl text-lg text-white/80">{text}</p>
       </Container>

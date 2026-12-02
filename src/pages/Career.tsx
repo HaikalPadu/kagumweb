@@ -18,7 +18,7 @@ function Poster({ src, title }: { src: string; title: string }) {
 
 export default function Career() {
   return <main>
-    <PageBanner eyebrow="CAREER" title="Join the team at Kagum Academy." text="We're on a mission to build exciting digital experiences. Come create, grow, and thrive with us." image={images.career} />
+    <PageBanner eyebrow="CAREER" title="Join the team at Kagum Advance Group" text="We're on a mission to build exciting digital experiences. Come create, grow, and thrive with us." image={images.career} />
     <section className="py-20"><Container>
       <div className="mb-14 flex flex-col gap-5 rounded-xl border border-brand/20 bg-red-50 p-7 sm:flex-row sm:items-center"><CalendarDays size={32} className="shrink-0 text-brand" aria-hidden="true" /><div><h2 className="heading text-2xl text-ink">Applications open in December</h2><div className="employment-types"><span>Internship</span><span>Part time</span><span>Full time</span></div><p className="mt-3 leading-relaxed text-slate-600">Explore the positions we offer and look out for our recruitment posters.</p></div></div>
       <div className="mx-auto max-w-2xl overflow-hidden rounded-xl border border-slate-200"><Poster src="/assets/enhanced/gambarposter.png" title="Kagum Academy" /></div>

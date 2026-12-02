@@ -1,5 +1,5 @@
 // Transcribed from the public Wix pages on 30 October 2026. Preserve source wording.
-export const welcome = "Welcome to Kagum Academy! We ignite growth with innovative digital marketing and training. Our passion is to empower businesses to thrive online. Join us and transform your digital presence today!";
+export const welcome = "Welcome to Kagum Advance Group! We ignite growth with innovative digital marketing and training. Our passion is to empower businesses to thrive online. Join us and transform your digital presence today!";
 export const aboutCopy = [
   "Founded in 2019, we're your go-to team for all things digital and educational. Think of us as your friendly neighborhood experts in making your business shine online, teaching you the ins and outs of digital marketing, guiding you through the maze of education options, providing top-notch training og 8 pillars of courses, and even helping you with supply and trading needs.",
   "Because we get it. We know you're looking for solutions that are straightforward, effective, and tailored just for you. We're here to listen, understand, and then deliver results that matter. Our mission is simple: to help you grow, learn, and succeed in today's fast-paced world.",

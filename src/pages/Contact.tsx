@@ -13,8 +13,9 @@ export default function Contact() {
   const items = [
     { icon: Phone, title: "WhatsApp us", lines: [contact.phone], href: contact.phoneHref },
     { icon: Mail, title: "Email us", lines: [contact.email], href: `mailto:${contact.email}` },
-    { icon: MapPin, title: "Head office", lines: contact.hq },
-    { icon: MapPin, title: "Branch", lines: contact.branch },
+    { icon: MapPin, title: "Headquarters (HQ)", lines: contact.hq },
+    { icon: MapPin, title: "Melaka branch", lines: contact.branch },
+    { icon: MapPin, title: "Bangi branch", lines: contact.bangi },
     { icon: Clock, title: "Office hours", lines: ["Monday – Friday", "9:00 AM – 6:00 PM"] },
   ];
 
@@ -57,7 +58,7 @@ export default function Contact() {
           </form>
         </Container>
       </section>
-      <iframe title="Kagum Advance office location" src={`https://www.google.com/maps?q=${encodeURIComponent(contact.mapQuery)}&output=embed`} className="block h-[450px] w-full border-0" loading="lazy" referrerPolicy="no-referrer-when-downgrade" allowFullScreen />
+      <Container className="grid gap-6 pb-20 lg:grid-cols-3">{[["Headquarters (HQ)", contact.mapQuery], ["Melaka branch", contact.branch.join(" ")], ["Bangi branch", contact.bangi.join(" ")]].map(([title, address]) => <section key={title}><h2 className="heading mb-4 text-xl">{title}</h2><iframe title={title + " location"} src={`https://www.google.com/maps?q=${encodeURIComponent(address)}&output=embed`} className="block h-[320px] w-full rounded-lg border-0" loading="lazy" referrerPolicy="no-referrer-when-downgrade" allowFullScreen /><a className="mt-4 inline-block font-semibold text-brand" href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`} target="_blank" rel="noreferrer">Open in Google Maps →</a></section>)}</Container>
     </main>
   );
 }

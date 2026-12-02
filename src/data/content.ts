@@ -152,9 +152,10 @@ export const contact = {
   email: "info@kagum.co",
   phone: "011-3969 9786",
   phoneHref: "https://wa.me/601139699786",
-  hq: ["No. 34-01, Jalan Pulai Makmur 5/1,", "Bandar Baru Kangkar Pulai,", "81300 Johor Bahru, Johor."],
-  branch: ["J 8837 Batu 15, Sungai Renggei,", "77300 Merlimau, Melaka."],
-  mapQuery: "No. 34-01, Jalan Pulai Makmur 5/1, Bandar Baru Kangkar Pulai, 81300 Johor Bahru, Johor",
+  hq: ["59 & 59A, Jalan Pulai Mutiara 4/10,", "Taman Pulai Mutiara,", "81300 Johor Bahru, Johor."],
+  branch: ["J8837 Batu 15, Sungai Renggei,", "77300 Merlimau, Melaka."],
+  bangi: ["1, Jalan 4/12G, Seksyen 4 Tambahan,", "43650 Bandar Baru Bangi, Selangor."],
+  mapQuery: "59 & 59A, Jalan Pulai Mutiara 4/10, Taman Pulai Mutiara, 81300 Johor Bahru, Johor",
   socials: {
     facebook: "https://facebook.com/KAGUM.academy",
     instagram: "https://instagram.com/kagum.academy/",
