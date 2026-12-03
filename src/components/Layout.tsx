@@ -59,8 +59,7 @@ export default function Layout({ path, children }: { path: string; children: Rea
       <header className={`sticky top-0 z-50 bg-white transition-shadow ${scrolled ? "shadow-[0_6px_30px_rgba(15,23,42,.08)]" : "border-b border-slate-100"}`}>
         <Container className="flex h-20 items-center justify-between">
           <Link to="/" className="flex items-center gap-3">
-            <img src="/assets/kagum-group-logo.png" alt="Kagum Advance" className="h-12 w-auto" />
-            <span className="heading text-lg leading-none">KAGUM<span className="block text-xs font-bold tracking-[.3em] text-brand">ADVANCE GROUP</span></span>
+            <img src="/assets/logo/LOGO%20KAGUM%20ADVANCE.png" alt="Kagum Advance Group Sdn. Bhd." className="h-16 w-56 object-cover" />
           </Link>
           <RandomLetterSwapNav path={path} />
           <button aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open} aria-controls="mobile-navigation" className="rounded-md border border-slate-200 p-2 lg:hidden" onClick={() => setOpen(!open)}>{open ? <X /> : <Menu />}</button>
@@ -78,8 +77,7 @@ export default function Layout({ path, children }: { path: string; children: Rea
         <Container className="grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-4">
           <div>
             <div className="flex items-center gap-3 text-white">
-              <img src="/assets/kagum-group-logo.png" alt="" className="h-12 w-auto rounded bg-white p-1" />
-              <span className="heading text-lg leading-none">KAGUM<span className="block text-xs tracking-[.3em] text-brand-light">ADVANCE GROUP</span></span>
+              <img src="/assets/logo/LOGO%20KAGUM%20ADVANCE.png" alt="Kagum Advance Group Sdn. Bhd." className="h-20 w-60 rounded bg-white object-cover" />
             </div>
             <p className="mt-5 text-sm font-semibold">KAGUM ADVANCE GROUP SDN. BHD.<br />202201014029 (1459726-U)</p><p className="mt-5 text-sm leading-relaxed">Capability, adaptability and scalability for people and organisations ready to move forward.</p>
             <div className="mt-5 text-white"><Socials size={18} /></div>
