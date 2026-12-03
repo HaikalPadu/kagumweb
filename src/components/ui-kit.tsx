@@ -43,7 +43,7 @@ export function PageBanner({ eyebrow, title, text, image, video, logo, serviceId
       <div className="absolute inset-0 bg-gradient-to-r from-ink via-ink/85 to-transparent" />
       <Container className="relative py-24 md:py-32">
         <Eyebrow light>{eyebrow}</Eyebrow>
-        {serviceId && <div className="mt-6 max-w-lg rounded-lg bg-white px-4 py-2"><ServiceLogo id={serviceId} /></div>}
+        {serviceId && <div className="mt-6 w-fit max-w-full rounded-lg bg-white px-3 py-2"><ServiceLogo id={serviceId} compact /></div>}
         {logo && <div className="mt-6 w-60 rounded-lg bg-white px-5 py-3"><img src={logo} alt={typeof title === "string" ? title : "Service logo"} className={logo.includes("academy") ? "h-24 w-full object-contain" : "h-20 w-full object-cover"} /></div>}
         <h1 className="heading mt-5 max-w-3xl text-5xl md:text-7xl">{title}</h1>
         <p className="mt-6 max-w-xl text-lg text-white/80">{text}</p>

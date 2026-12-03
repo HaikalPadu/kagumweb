@@ -75,7 +75,7 @@ const originalServices: Service[] = [
   },
 ];
 
-export const services: Service[] = originalServices.filter(s => ["training-provider","digital","supply"].includes(s.id)).map(s => ({...s, title: s.id === "training-provider" ? "Kagum Academy" : s.id === "digital" ? "Kagum Digital" : "Kagum Supplies", image: s.id === "digital" ? "/assets/digital-updated.png" : s.id === "supply" ? "/assets/supplies-updated.png" : s.image }));
+export const services: Service[] = originalServices.filter(s => ["training-provider","digital","supply"].includes(s.id)).map(s => ({...s, title: s.id === "training-provider" ? "Kagum Academy" : s.id === "digital" ? "Kagum Digital" : "Kagum Supplies", image: s.id === "digital" ? "/assets/digital-updated.png" : s.id === "supply" ? "/assets/kagumsupplies.jpg" : s.image }));
 services.push({ id: "space", eyebrow: "Kagum Space", title: "Kagum Space", short: "Get in touch to find out more about Kagum Space.", description: "Contact our team for information about Kagum Space and availability.", points: ["Enquire about availability", "Discuss your requirements with our team"], image: "/assets/logo/logo kagum space.png" });
 
 export const courseTracks: Record<string, string[]> = {
