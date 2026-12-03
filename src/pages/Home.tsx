@@ -49,9 +49,9 @@ export default function Home() {
               const Icon = serviceIcons[s.id];
               return (
                 <Link key={s.id} to={`/services/${s.id}`} className="group overflow-hidden rounded-lg border border-slate-200 bg-white transition hover:-translate-y-1 hover:shadow-[0_20px_50px_rgba(15,23,42,.12)]">
-                  <div className="relative h-52 overflow-hidden">
-                    <img src={s.image} alt={s.title} loading="lazy" className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
-                    <span className="absolute bottom-0 left-6 grid h-14 w-14 translate-y-1/2 place-items-center rounded-md bg-brand text-white shadow-lg"><Icon size={26} /></span>
+                  <div className="relative h-52">
+                    <div className="h-full overflow-hidden"><img src={s.image} alt={s.title} loading="lazy" className="h-full w-full object-cover transition duration-500 group-hover:scale-105" /></div>
+                    <span className="absolute bottom-0 left-6 z-10 grid h-14 w-14 translate-y-1/2 place-items-center rounded-md bg-brand text-white shadow-lg"><Icon size={26} /></span>
                   </div>
                   <div className="p-6 pt-10">
                     <p className="text-xs font-bold uppercase tracking-widest text-brand">{s.eyebrow}</p>
