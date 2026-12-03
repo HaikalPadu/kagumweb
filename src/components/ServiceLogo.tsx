@@ -1,6 +1,7 @@
 export default function ServiceLogo({ id }: { id: string }) {
-  const brand = id === "training-provider" ? "academy" : id;
-  const icon = brand === "academy" ? "/assets/kagum-academy-logo.png" : brand === "supply" ? "/assets/kagum-supplies-logo.png" : `/assets/logo/Logo 'K' kagum ${brand}.png`;
-  const name = brand === "supply" ? "supplies" : brand;
-  return <div className="my-5 flex items-center gap-4"><img src={icon} alt="" className="h-24 w-24 shrink-0 object-contain" /><img src={`/assets/logo/Logo wording kagum ${name}.png`} alt={`Kagum ${name}`} className="h-20 min-w-0 w-48 object-contain" /></div>;
+  const name = id === "training-provider" ? "academy" : id === "supply" ? "supplies" : id;
+  return <div className="my-5 flex w-full items-center gap-3">
+    <div className="h-32 w-32 shrink-0 overflow-hidden rounded bg-white sm:h-40 sm:w-40"><img src={`/assets/logo/Logo 'K' kagum ${name}.png?v=2`} alt={`Kagum ${name} symbol`} className="h-full w-full scale-[1.3] object-cover" /></div>
+    <img src={`/assets/logo/Logo wording kagum ${name}.png?v=2`} alt={`Kagum ${name}`} className="min-w-0 flex-1 object-contain" />
+  </div>;
 }

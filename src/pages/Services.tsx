@@ -49,7 +49,7 @@ export function ServiceDetail({ id }: { id: string }) {
   const others = services.filter((x) => x.id !== id);
   return (
     <main>
-      <PageBanner eyebrow={s.eyebrow} title={s.title} text={s.short} image={s.image} logo={s.id === "space" ? "/assets/logo/Logo wording kagum space.png" : "/assets/kagum-supplies-updated.png"} />
+      <PageBanner eyebrow={s.eyebrow} title={s.title} text={s.short} image={s.image} serviceId={s.id} />
       <section className="py-24">
         <Container className="grid gap-12 lg:grid-cols-[1fr_360px]">
           <div>

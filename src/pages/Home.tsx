@@ -2,7 +2,7 @@ import ServiceLogo from "@/src/components/ServiceLogo";
 import { ArrowRight, Award, CheckCircle2, GraduationCap, Megaphone, MonitorCog, Package, Shield } from "lucide-react";
 import { Link } from "@/src/router";
 import { ButtonLink, Container, CtaBand, Eyebrow, SectionTitle } from "@/src/components/ui-kit";
-import { brands, images, partners, services, stats } from "@/src/data/content";
+import { brands, images, partners, services } from "@/src/data/content";
 import LogoCloud from "@/components/ui/logo-cloud-15";
 
 export const serviceIcons: Record<string, typeof GraduationCap> = {
@@ -33,20 +33,6 @@ export default function Home() {
             <div className="mt-10 flex items-stretch gap-3 [&>a]:justify-center [&>a]:px-3 [&>a]:text-[10px] sm:gap-4 sm:[&>a]:px-6 sm:[&>a]:text-sm [&>a>svg]:shrink-0">
               <ButtonLink to="/services">Our services</ButtonLink>
             </div>
-          </div>
-        </Container>
-      </section>
-
-      {/* Stats bar */}
-      <section className="relative z-10 -mt-16">
-        <Container>
-          <div className="grid grid-cols-2 overflow-hidden rounded-lg bg-white shadow-[0_25px_60px_rgba(15,23,42,.15)] lg:grid-cols-4">
-            {stats.map((s, i) => (
-              <div key={s.label} className={`p-8 text-center ${i === 0 ? "bg-brand text-white" : ""} ${i > 0 ? "border-l border-slate-100" : ""}`}>
-                <div className="heading text-4xl md:text-5xl">{s.value}</div>
-                <div className={`mt-2 text-xs font-bold uppercase tracking-widest ${i === 0 ? "text-white/80" : "text-slate-500"}`}>{s.label}</div>
-              </div>
-            ))}
           </div>
         </Container>
       </section>
