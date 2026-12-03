@@ -1,3 +1,4 @@
+import ServiceLogo from "@/src/components/ServiceLogo";
 import { ArrowRight, Award, CheckCircle2, GraduationCap, Megaphone, MonitorCog, Package, Shield } from "lucide-react";
 import { Link } from "@/src/router";
 import { ButtonLink, Container, CtaBand, Eyebrow, SectionTitle } from "@/src/components/ui-kit";
@@ -9,6 +10,7 @@ export const serviceIcons: Record<string, typeof GraduationCap> = {
   digital: Megaphone,
   it: MonitorCog,
   supply: Package,
+  space: Package,
   prosilat: Shield,
 };
 
@@ -26,11 +28,10 @@ export default function Home() {
               Welcome to <span className="text-brand-light">Kagum Advance Group</span>
             </h1>
             <p className="mt-7 max-w-xl text-lg leading-relaxed text-white/85 md:text-xl">
-              Kagum Academy, Kagum Digital and Kagum Supplies — one trusted partner for people and organisations ready to grow.
+              Kagum Academy, Kagum Digital, Kagum Supplies and Kagum Space — one trusted partner for people and organisations ready to grow.
             </p>
             <div className="mt-10 flex items-stretch gap-3 [&>a]:justify-center [&>a]:px-3 [&>a]:text-[10px] sm:gap-4 sm:[&>a]:px-6 sm:[&>a]:text-sm [&>a>svg]:shrink-0">
               <ButtonLink to="/services">Our services</ButtonLink>
-              <ButtonLink to="/services/training-provider" variant="outline">Explore Kagum Academy</ButtonLink>
             </div>
           </div>
         </Container>
@@ -54,7 +55,7 @@ export default function Home() {
       <section className="py-24">
         <Container>
           <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
-            <SectionTitle eyebrow="What we do" title={<>Three services. <span className="text-brand">One partner.</span></>} />
+            <SectionTitle eyebrow="What we do" title={<>Four services. <span className="text-brand">One partner.</span></>} />
             <ButtonLink to="/services">All services</ButtonLink>
           </div>
           <div className="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
@@ -68,7 +69,7 @@ export default function Home() {
                   </div>
                   <div className="p-6 pt-10">
                     <p className="text-xs font-bold uppercase tracking-widest text-brand">{s.eyebrow}</p>
-                    <img src={s.id === "training-provider" ? "/assets/kagum-academy-logo.png" : s.id === "digital" ? "/assets/kagum-digital-updated.png" : "/assets/kagum-supplies-updated.png"} alt="" className={s.id === "training-provider" ? "mt-5 h-20 w-36 object-contain" : "mt-5 h-20 w-64 object-cover"} /><h3 className="heading mt-4 text-2xl">{s.title}</h3>
+                    <ServiceLogo id={s.id} /><h3 className="heading mt-4 text-2xl">{s.title}</h3>
                     <p className="mt-3 text-slate-600">{s.short}</p>
                     <span className="mt-5 inline-flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-ink group-hover:text-brand">Learn more <ArrowRight size={16} /></span>
                   </div>

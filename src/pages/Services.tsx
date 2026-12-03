@@ -1,3 +1,4 @@
+import ServiceLogo from "@/src/components/ServiceLogo";
 import { ArrowLeft, ArrowRight, CheckCircle2 } from "lucide-react";
 import { Link } from "@/src/router";
 import { ButtonLink, Container, CtaBand, PageBanner } from "@/src/components/ui-kit";
@@ -9,7 +10,7 @@ import DigitalMarketing from "./DigitalMarketing";
 export function Services() {
   return (
     <main>
-      <PageBanner eyebrow="Our services" title={<>Everything you need <span className="text-brand-light">to move forward.</span></>} text="Kagum Academy, Kagum Digital and Kagum Supplies — delivered by one connected team." image={images.training} />
+      <PageBanner eyebrow="Our services" title={<>Everything you need <span className="text-brand-light">to move forward.</span></>} text="Kagum Academy, Kagum Digital, Kagum Supplies and Kagum Space — delivered by one connected team." image={images.training} />
       <section className="py-24">
         <Container className="grid gap-20">
           {services.map((s, i) => {
@@ -19,7 +20,7 @@ export function Services() {
                 <div>
                   <div className="flex items-center gap-4">
                     <span className="heading text-5xl text-brand">0{i + 1}</span>
-                    <img src={s.id === "training-provider" ? "/assets/kagum-academy-logo.png" : s.id === "digital" ? "/assets/kagum-digital-updated.png" : "/assets/kagum-supplies-updated.png"} alt={s.title} className={s.id === "training-provider" ? "h-24 w-28 object-contain" : "h-20 w-56 max-w-[65%] object-cover"} />
+                    <ServiceLogo id={s.id} />
                   </div>
                     <p className="mt-6 text-xs font-bold uppercase tracking-widest text-brand">{s.eyebrow}</p>
                   <h2 className="heading mt-2 text-4xl">{s.title}</h2>
@@ -48,7 +49,7 @@ export function ServiceDetail({ id }: { id: string }) {
   const others = services.filter((x) => x.id !== id);
   return (
     <main>
-      <PageBanner eyebrow={s.eyebrow} title={s.title} text={s.short} image={s.image} logo="/assets/kagum-supplies-updated.png" />
+      <PageBanner eyebrow={s.eyebrow} title={s.title} text={s.short} image={s.image} logo={s.id === "space" ? "/assets/logo/Logo wording kagum space.png" : "/assets/kagum-supplies-updated.png"} />
       <section className="py-24">
         <Container className="grid gap-12 lg:grid-cols-[1fr_360px]">
           <div>

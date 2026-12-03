@@ -15,7 +15,7 @@ const groups = [
 ];
 
 export function PricingSection({ onSelect }: { onSelect: (plan: DigitalPlanSelection) => void }) {
-  const [group, setGroup] = useState("social");
+  const [group, setGroup] = useState("");
   const layoutId = useId();
   const reduced = useReducedMotion();
   return <section className="py-20" aria-labelledby={`${layoutId}-heading`}>
@@ -27,12 +27,8 @@ export function PricingSection({ onSelect }: { onSelect: (plan: DigitalPlanSelec
       </div>
       <LayoutGroup id={layoutId}>
         <Tabs.Root value={group} onValueChange={setGroup} className="mt-8">
-          <Tabs.List aria-label="Pricing services" className="pricing-toggle">
-            {groups.map(item => <Tabs.Trigger key={item.id} value={item.id} className="pricing-toggle-button">
-              {group === item.id && <motion.span layoutId="pricing-selection" className="pricing-toggle-selection" transition={reduced ? { duration: 0 } : { type: "spring", stiffness: 300, damping: 30 }} aria-hidden="true" />}
-              <span className="relative z-10">{item.label}</span>
-            </Tabs.Trigger>)}
-          </Tabs.List>
+          <label className="mx-auto block max-w-lg font-semibold">Package pricing<select className="mt-3 w-full rounded-lg border border-slate-300 bg-white p-4" value={group} onChange={event => setGroup(event.target.value)}><option value="">Choose a service</option>{groups.map(item => <option key={item.id} value={item.id}>{item.label}</option>)}<option value="advertising">Digital Advertising Services</option><option value="web">Web Development</option></select></label>
+          {(group === "advertising" || group === "web") && <div className="mx-auto mt-10 max-w-lg rounded-xl border p-8"><h3 className="heading text-2xl">{group === "web" ? "Web Development" : "Digital Advertising Services"}</h3><p className="mt-5 text-3xl font-bold text-brand">From RM {group === "web" ? "500" : "100"}+</p><p className="mt-3">{group === "web" ? "Custom website design. Contact us for a tailored quote." : "Per management fee. Contact us to discuss your campaign."}</p><button className="pricing-cta mt-6" onClick={() => onSelect({service: group === "web" ? "Web Development" : "Digital Advertising Services", option: ""})}>Enquire about this service</button></div>}
           {groups.map(item => <Tabs.Content key={item.id} value={item.id} className="mt-10 rounded-xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand">
             <motion.div initial={reduced ? false : { opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .3 }} className="grid items-stretch gap-6 lg:grid-cols-3">
               {item.plans.map((plan, index) => {
