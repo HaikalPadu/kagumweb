@@ -10,7 +10,7 @@ import DigitalMarketing from "./DigitalMarketing";
 export function Services() {
   return (
     <main>
-      <PageBanner eyebrow="Our services" title={<>Everything you need <span className="text-brand-light">to move forward.</span></>} text="Kagum Academy, Kagum Digital, Kagum Supplies and Kagum Space — delivered by one connected team." image={images.training} />
+      <PageBanner eyebrow="Our services" title={<>Everything you need <span className="text-brand-light">to move forward.</span></>} text="Kagum Academy, Kagum Digital, Kagum Supplies and Kagum Space — delivered by one connected team." image="/assets/photos/IMG_1205.jpg" />
       <section className="py-24">
         <Container className="grid gap-20">
           {services.map((s, i) => {

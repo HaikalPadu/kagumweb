@@ -6,7 +6,7 @@ import { ProgrammeGraphic } from "@/src/components/SectionGraphics";
 
 export default function Academy() {
   const academy = services.find(s => s.id === "training-provider")!;
-  const photos = Object.keys(import.meta.glob("/public/assets/photos/*.{jpg,jpeg,png,webp}")).map(path => path.replace("/public", ""));
+  const photos = Object.keys(import.meta.glob("/public/assets/photos/*.{jpg,jpeg,png,webp}")).filter(path => !path.includes("IMG_1205")).map(path => path.replace("/public", ""));
   return <main>
     <PageBanner eyebrow="Training & development" title="Kagum Academy" text={academy.description} image={academy.image} video="/assets/KagumAcademyFootage.mp4" serviceId="training-provider" />
     <section className="py-10"><Container className="grid grid-cols-2 gap-4 lg:grid-cols-4">{stats.map(stat => <div key={stat.label} className="rounded-lg bg-slate-50 p-6 text-center"><p className="heading text-4xl text-brand">{stat.value}</p><p className="mt-3 text-xs font-bold uppercase">{stat.label}</p></div>)}</Container></section>
