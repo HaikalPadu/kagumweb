@@ -40,6 +40,16 @@ export default async function applications(req: IncomingMessage & { body?: unkno
     const result = await transport.sendMail({ from: SMTP_FROM, to: "kagum.app@gmail.com", replyTo: email, subject: `Kagum website: ${data.topic.replace(/[\r\n]/g, " ")}`, text: fields.filter(([key]) => key !== "website").map(([key, value]) => `${key}: ${value}`).join("\n\n") });
     if (!result.accepted.length) throw new Error("Message rejected");
     return reply(200, { ok: true });
-  } catch { return reply(502, { error: "Email could not be sent. Please try again or email kagum.app@gmail.com." }); }
+  } catch (error) {
+    // Log only diagnostic codes, never credentials, message content or SMTP responses.
+    const failure = error as { code?: unknown; responseCode?: unknown; command?: unknown };
+    const code = typeof failure.code === "string" && /^[A-Z_]+$/.test(failure.code) ? failure.code : "UNKNOWN";
+    console.error("SMTP delivery failed", {
+      code,
+      responseCode: typeof failure.responseCode === "number" ? failure.responseCode : undefined,
+      command: typeof failure.command === "string" ? failure.command.split(" ")[0] : undefined,
+    });
+    return reply(502, { error: "Email could not be sent. Please try again or email kagum.app@gmail.com." });
+  }
   finally { transport.close(); }
 }
