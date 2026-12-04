@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "postinstall": "npm run build",
     "build": "tsc -b && vite build && tsc -p tsconfig.server.json",
     "start": "node server-dist/start.js",
     "preview": "vite preview"
