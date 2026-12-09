@@ -24,7 +24,7 @@ export default function LogoCloud({ logos, title = "Trusted by & collaborating w
       <div className="collaborator-track" style={{ "--logo-duration": `${distance ? distance / PIXELS_PER_SECOND : 120}s` } as CSSProperties}>
         {[0, 1].map((copy) => <div key={copy} ref={copy === 0 ? groupRef : undefined} className="collaborator-group" aria-hidden={copy === 1 ? true : undefined}>
           {logos.map((logo) => <div key={logo.name} className="flex h-28 shrink-0 items-center justify-center sm:h-32">
-            <img src={logo.logo} alt={copy === 1 ? "" : logo.name} draggable={false} className="collaborator-logo" />
+            <img src={logo.logo} alt={copy === 1 ? "" : logo.name} draggable={false} className="collaborator-logo" style={logo.name === "PETRONAS" ? { borderRadius: 0 } : undefined} />
           </div>)}
         </div>)}
       </div>

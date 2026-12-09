@@ -98,7 +98,7 @@ export const stats = [
 ];
 
 export const partners = [
-  { name: "PETRONAS", logo: "/assets/collaborations/PETRONAS.png" },
+  { name: "PETRONAS", logo: "/assets/collaborations/petronas-full.svg" },
   { name: "HRDC Training", logo: "/assets/collaborations/hrdc-training.png" },
   { name: "HRD Corp Claimable", logo: "/assets/collaborations/hrdc-corp-claimable.png" },
   { name: "Majlis Amanah Rakyat", logo: "/assets/collaborations/mara.png" },
