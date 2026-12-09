@@ -75,7 +75,7 @@ const originalServices: Service[] = [
   },
 ];
 
-export const services: Service[] = originalServices.filter(s => ["training-provider","digital","supply"].includes(s.id)).map(s => ({...s, title: s.id === "training-provider" ? "Kagum Academy" : s.id === "digital" ? "Kagum Digital" : "Kagum Supplies", image: s.id === "digital" ? "/assets/digital-updated.png" : s.id === "supply" ? "/assets/kagumsupplies.jpg" : s.image }));
+export const services: Service[] = originalServices.filter(s => ["training-provider","digital","supply"].includes(s.id)).map(s => ({...s, title: s.id === "training-provider" ? "Kagum Academy" : s.id === "digital" ? "Kagum Digital" : "Kagum Supplies", image: s.id === "digital" ? "/assets/gambar-kagum-digital.jpg" : s.id === "supply" ? "/assets/kagumsupplies.jpg" : s.image }));
 services.push({ id: "space", eyebrow: "Kagum Space", title: "Kagum Space", short: "Get in touch to find out more about Kagum Space.", description: "Contact our team for information about Kagum Space and availability.", points: ["Enquire about availability", "Discuss your requirements with our team"], image: "/assets/gambardigitalservices.jpg" });
 
 export const courseTracks: Record<string, string[]> = {
@@ -98,6 +98,7 @@ export const stats = [
 ];
 
 export const partners = [
+  { name: "PETRONAS", logo: "/assets/collaborations/PETRONAS.png" },
   { name: "HRDC Training", logo: "/assets/collaborations/hrdc-training.png" },
   { name: "HRD Corp Claimable", logo: "/assets/collaborations/hrdc-corp-claimable.png" },
   { name: "Majlis Amanah Rakyat", logo: "/assets/collaborations/mara.png" },
@@ -131,9 +132,9 @@ export const partners = [
 ];
 
 export const brands = [
-  { name: "Kagum Academy", logo: "/assets/kagum-academy-logo.png", poster: "/assets/brands/kagum-academy-enhanced.png", original: "/assets/brands/kagum-academy-original.png", text: "Training & HRDC programmes" },
-  { name: "Kagum Digital", logo: "/assets/kagum-digital-logo.png", poster: "/assets/brands/kagum-digital-enhanced.png", original: "/assets/brands/kagum-digital-original.png", text: "Digital marketing & web" },
-  { name: "Kagum Supplies", logo: "/assets/kagum-supplies-logo.png", poster: "/assets/brands/kagum-supplies-enhanced.png", original: "/assets/brands/kagum-supplies-original.png", text: "Supply & trading" },
+  { name: "Kagum Academy", logo: "/assets/kagum-academy-logo.png", poster: "/assets/FLYERS.ai/1.png", text: "Training & HRDC programmes" },
+  { name: "Kagum Digital", logo: "/assets/kagum-digital-logo.png", poster: "/assets/FLYERS.ai/2.png", text: "Digital marketing & web" },
+  { name: "Kagum Supplies", logo: "/assets/kagum-supplies-logo.png", poster: "/assets/FLYERS.ai/4.png", text: "Supply & trading" },
 ];
 
 export const values = [
