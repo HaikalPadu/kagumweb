@@ -19,7 +19,7 @@ export default function Home() {
     <main>
       {/* Hero */}
       <section className="relative min-h-[680px] overflow-hidden bg-ink text-white">
-        <img src={images.hero} alt="Kagum training session" className="absolute inset-0 h-full w-full object-cover" />
+        <img src={images.hero} alt="Kagum training session" fetchPriority="high" className="absolute inset-0 h-full w-full object-cover" />
         <div className="absolute inset-0 bg-gradient-to-r from-ink/95 via-ink/75 to-ink/10" />
         <Container className="relative flex min-h-[680px] flex-col justify-center py-24">
           <div className="fade-up max-w-2xl">

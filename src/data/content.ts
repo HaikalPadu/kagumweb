@@ -14,12 +14,12 @@ export type Service = {
 const px = (id: number, w = 1600) => `https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=${w}`;
 
 export const images = {
-  hero: "/assets/enhanced/gambarmain.png",
-  about: "/assets/enhanced/gambarmain.png",
-  team: "/assets/enhanced/gambarhrdcclaimmable.png",
-  career: "/assets/enhanced/gambarcareer.png",
+  hero: "/assets/optimized/enhanced/gambarmain.webp",
+  about: "/assets/optimized/enhanced/gambarmain.webp",
+  team: "/assets/optimized/enhanced/gambarhrdcclaimmable.webp",
+  career: "/assets/optimized/enhanced/gambarcareer.webp",
   contact: px(3182812),
-  training: "/assets/enhanced/gambarhrdctrainingprovider.png",
+  training: "/assets/optimized/enhanced/gambarhrdctrainingprovider.webp",
 };
 
 const originalServices: Service[] = [
@@ -31,7 +31,7 @@ const originalServices: Service[] = [
     description:
       "As a registered HRD Corp training provider, Kagum delivers practical programmes across entrepreneurship, leadership, digital skills, technology and more — designed to create measurable workplace impact.",
     points: ["50+ courses across modern business skills", "Practical, hands-on skills development", "Networking with professionals and industry experts", "HRD Corp claimable for eligible employers"],
-    image: "/assets/enhanced/gambarhrdctrainingprovider.png",
+    image: "/assets/optimized/enhanced/gambarhrdctrainingprovider.webp",
   },
   {
     id: "digital",
@@ -41,7 +41,7 @@ const originalServices: Service[] = [
     description:
       "Kagum Digital helps ambitious businesses grow online through strategic social media management, digital advertising, content production and website development.",
     points: ["Social media management", "Digital advertising campaigns", "Content creation and videography", "Website design and development"],
-    image: "/assets/enhanced/gambardigitalservices.png",
+    image: "/assets/optimized/enhanced/gambardigitalservices.webp",
   },
   {
     id: "it",
@@ -51,7 +51,7 @@ const originalServices: Service[] = [
     description:
       "From system integration to software needs, our IT consultants help organisations build efficient and reliable technology infrastructure.",
     points: ["IT solutions and integration", "Software and system requirements", "Efficient technology infrastructure", "Ongoing advisory and support"],
-    image: "/assets/enhanced/gambaritconsultant.png",
+    image: "/assets/optimized/enhanced/gambaritconsultant.webp",
   },
   {
     id: "supply",
@@ -61,7 +61,7 @@ const originalServices: Service[] = [
     description:
       "Kagum Supplies provides dependable sourcing, trading and delivery of quality products for organisations across the public and private sectors.",
     points: ["Supply and trading of products", "Seamless sourcing and distribution", "High-quality, on-time delivery", "Government and corporate procurement"],
-    image: "/assets/enhanced/gambarsupplyandtrading.png",
+    image: "/assets/optimized/enhanced/gambarsupplyandtrading.webp",
   },
   {
     id: "prosilat",
@@ -71,11 +71,11 @@ const originalServices: Service[] = [
     description:
       "Akademi ProSilat is Kagum's community initiative that develops discipline, confidence and self-defence skills through the heritage of silat.",
     points: ["Silat training for all age groups", "Community and youth development", "Self-defence programmes for women", "Collaboration-led programmes"],
-    image: "/assets/enhanced/gambarsilat.png",
+    image: "/assets/optimized/enhanced/gambarsilat.webp",
   },
 ];
 
-export const services: Service[] = originalServices.filter(s => ["training-provider","digital","supply"].includes(s.id)).map(s => ({...s, title: s.id === "training-provider" ? "Kagum Academy" : s.id === "digital" ? "Kagum Digital" : "Kagum Supplies", image: s.id === "digital" ? "/assets/gambar-kagum-digital.jpg" : s.id === "supply" ? "/assets/kagumsupplies.jpg" : s.image }));
+export const services: Service[] = originalServices.filter(s => ["training-provider","digital","supply"].includes(s.id)).map(s => ({...s, title: s.id === "training-provider" ? "Kagum Academy" : s.id === "digital" ? "Kagum Digital" : "Kagum Supplies", image: s.id === "digital" ? "/assets/optimized/gambar-kagum-digital.webp" : s.id === "supply" ? "/assets/optimized/kagumsupplies.webp" : s.image }));
 services.push({ id: "space", eyebrow: "Kagum Space", title: "Kagum Space", short: "Get in touch to find out more about Kagum Space.", description: "Contact our team for information about Kagum Space and availability.", points: ["Enquire about availability", "Discuss your requirements with our team"], image: "/assets/gambardigitalservices.jpg" });
 
 export const courseTracks: Record<string, string[]> = {
@@ -132,9 +132,9 @@ export const partners = [
 ];
 
 export const brands = [
-  { name: "Kagum Academy", logo: "/assets/kagum-academy-logo.png", poster: "/assets/FLYERS.ai/1.png", text: "Training & HRDC programmes" },
-  { name: "Kagum Digital", logo: "/assets/kagum-digital-logo.png", poster: "/assets/FLYERS.ai/2.png", text: "Digital marketing & web" },
-  { name: "Kagum Supplies", logo: "/assets/kagum-supplies-logo.png", poster: "/assets/FLYERS.ai/4.png", text: "Supply & trading" },
+  { name: "Kagum Academy", logo: "/assets/kagum-academy-logo.png", poster: "/assets/optimized/FLYERS.ai/1.webp", text: "Training & HRDC programmes" },
+  { name: "Kagum Digital", logo: "/assets/kagum-digital-logo.png", poster: "/assets/optimized/FLYERS.ai/2.webp", text: "Digital marketing & web" },
+  { name: "Kagum Supplies", logo: "/assets/kagum-supplies-logo.png", poster: "/assets/optimized/FLYERS.ai/4.webp", text: "Supply & trading" },
 ];
 
 export const values = [
